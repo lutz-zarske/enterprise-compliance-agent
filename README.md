@@ -12,8 +12,9 @@
 E-Rechnung (EN 16931), EU AI Act und DSGVO. Die App liest einen Beleg, prüft
 Pflichtangaben und Rechenwerte, erkennt personenbezogene Daten und KI-Risiken
 und vergibt einen nachvollziehbaren Score von 0 bis 100. Den Score berechnet ein
-festes Regelwerk, nicht die KI. Jedes Ergebnis landet fälschungssicher im
-Prüfprotokoll; freigeben und versiegeln kann nur eine Prüfperson. Läuft ohne GPU
+festes Regelwerk, nicht die KI. Jedes Ergebnis landet in einem hash-verketteten
+Prüfprotokoll, in dem nachträgliche Änderungen auffallen; freigeben und
+versiegeln kann nur eine Prüfperson. Läuft ohne GPU
 und ohne API-Key – ein KI-Modell (lokal oder in der Cloud) ergänzt die Prüfung,
 ist aber keine Voraussetzung.
 
@@ -35,6 +36,11 @@ ist aber keine Voraussetzung.
 > UI & reports in DE / EN / ES · technical documentation in German.
 
 ![Rundgang in 30 Sekunden: Musterdaten laden, Rechnung mit Steuerfalle mit Score 45 und Tooltip zur Revisionssperre, ZUGFeRD-Rechnung mit Score 100 und XML-Datensatz, Prüfprotokoll mit intakter Hash-Kette, Export-Dialog mit Prüfbefehl](docs/screenshots/demo.gif)
+
+*Rundgang in 30 Sekunden mit Musterdaten (ohne KI-Kontingent): Rechnung mit
+Steuerfalle (Score 45, Revisionssperre mit Erklärung) → hybride ZUGFeRD-Rechnung
+(Score 100, XML-Datensatz) → Protokoll mit intakter Hash-Kette → Export-Dialog
+mit Prüfbefehl.*
 
 **Inhalt:** [Schnellstart](#schnellstart) · [Was geprüft wird](#was-geprüft-wird) ·
 [Oberfläche](#oberfläche) · [Architektur](#architektur) ·
