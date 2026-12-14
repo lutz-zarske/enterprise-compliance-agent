@@ -140,19 +140,17 @@ Bedienung im Detail, Tastaturkürzel und Exporte:
 
 ```mermaid
 flowchart TB
-    U[Upload PDF / XML<br/>einzeln oder Batch] --> J[Job-Warteschlange<br/>HTTP 202 · Fortschritt · Abbruch]
-    J --> P1[1 Text-Layer & XML-Vorrang]
-    P1 -- E-Rechnung --> X[EN-16931-Parser<br/>deterministisch]
-    P1 --> P2[2 PII-Scanner & Privacy Vault]
-    P2 --> K{KI-Kaskade}
-    K --> P3[3 § 14 UStG Extraktion & Prüfung]
-    P3 --> P4[4 EU AI Act, Scorecard & Ledger]
-    X --> P4
+    U[Upload PDF / XML<br/>einzeln oder Batch] --> J[Job-Warteschlange<br/>Fortschritt · Abbruch]
+    J --> P1[Text-Layer & XML-Vorrang]
+    P1 -- E-Rechnung --> X[EN-16931-Parser<br/>ohne KI]
+    P1 --> V[PII-Scanner &<br/>Privacy Vault]
+    V --> K{KI-Kaskade}
     K -. alle Stufen ausgefallen .-> H[Regelwerk-Audit<br/>gekennzeichnet]
+    K --> P4[§ 14 UStG · EU AI Act<br/>Scorecard]
+    X --> P4
     H --> P4
-    P4 --> L[(Hash-Kette SHA-256<br/>Prüfer-Ereignisse Ed25519)]
-    P4 --> UI[Prüfung · Copilot · Protokoll]
-    UI --> S[Siegel · Übersteuerung<br/>Art. 14]
+    P4 --> S[Prüfperson<br/>Siegel · Übersteuerung]
+    P4 --> L[(Hash-Kette<br/>SHA-256 · Ed25519)]
     S --> L
     L --> ZIP[Prüfdatenpaket<br/>ZIP + signiertes Manifest]
 ```
