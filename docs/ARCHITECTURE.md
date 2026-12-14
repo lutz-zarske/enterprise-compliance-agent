@@ -2,7 +2,9 @@
 
 Technischer Überblick über den Enterprise Compliance Agent: Komponenten,
 Datenfluss, Ausfallsicherheit und die Entscheidungen dahinter. Für Bedienung
-und Schnellstart siehe [`README.md`](../README.md), für die Rechtsgrundlagen
+und Schnellstart siehe [`README.md`](../README.md), für Installation, API und
+Konfiguration [`BETRIEB.md`](BETRIEB.md), für die fachlichen Regeln
+[`FUNKTIONEN.md`](FUNKTIONEN.md) und für die Rechtsgrundlagen
 [`RECHTLICHE_ANALYSE_2026.md`](RECHTLICHE_ANALYSE_2026.md).
 
 ## Leitlinien
@@ -18,7 +20,7 @@ und Schnellstart siehe [`README.md`](../README.md), für die Rechtsgrundlagen
 ## Systemübersicht
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph Browser
         UI[Next.js 15 · React 19<br/>Prüfung · Copilot · Protokoll]
     end
