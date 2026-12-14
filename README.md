@@ -82,11 +82,14 @@ cd frontend && npm ci
 npm run build && npm run start
 ```
 
-**Danach:** <http://127.0.0.1:3001> öffnen und oben rechts **Musterdaten**
-wählen – vier frei erfundene Beispielbelege sind in Sekunden geprüft, ohne
-KI-Modell und ohne Kosten. Für eigene Belege unter **Einstellungen ›
-KI-Einrichtung** einen Cloud-Key hinterlegen oder ein lokales Modell einrichten
-([Ollama](docs/BETRIEB.md#lokales-modell-ollama)).
+**Danach:** <http://127.0.0.1:3001> öffnen. Eigene PDFs und E-Rechnungen links
+hochladen – oder zum schnellen Kennenlernen oben rechts **Musterdaten** wählen:
+vier frei erfundene Beispielbelege, in Sekunden geprüft und ohne Kosten.
+E-Rechnungen (XML) prüft die App ganz ohne KI. Bei PDF-Rechnungen liest ein
+KI-Modell die Felder; dafür unter **Einstellungen › KI-Einrichtung** einen
+Cloud-Key hinterlegen oder ein lokales Modell einrichten
+([Ollama](docs/BETRIEB.md#lokales-modell-ollama)). Ohne Modell prüft das
+Regelwerk allein und kennzeichnet das Ergebnis.
 
 > **Im Netzwerk betreiben:** `API_KEY` setzen – dann verlangt jeder Endpunkt
 > außer `/health` den Header `X-API-Key`. Alle Einstellungen und Hinweise zum

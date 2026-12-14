@@ -19,9 +19,6 @@ Voraussetzung: Python 3.11+ und Node.js 20+. Der Starter
 * startet Backend (`:8001`) und Frontend (`:3001`) parallel und öffnet den
   Browser, sobald beide antworten (`-NoBrowser` unterdrückt das).
 
-Eine Kopie der `.bat`-Dateien außerhalb des Projekts (etwa auf dem Desktop)
-findet das Projekt über die Umgebungsvariable `ECA_HOME`.
-
 ### Manuell (macOS / Linux)
 
 ```bash

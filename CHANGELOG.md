@@ -3,6 +3,15 @@
 Wesentliche Änderungen je Version (Versionierung nach [SemVer](https://semver.org/lang/de/)).
 Details zu Aufbau und Entscheidungen: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 
+## Dokumentation – 14.12.2026 (ohne neue Version, Code unverändert)
+
+- README auf das Wesentliche gekürzt; die Details stehen unverändert in
+  [`docs/FUNKTIONEN.md`](docs/FUNKTIONEN.md) (Prüfregeln, Rechtsnormen, Score,
+  Protokoll, Datenschutz) und [`docs/BETRIEB.md`](docs/BETRIEB.md)
+  (Installation, Konfiguration, API, Tests, Entwicklung).
+- Rundgang als GIF in 30 Sekunden, neuer Protokoll-Screenshot, Architektur-Diagramme
+  senkrecht angeordnet.
+
 ## v2.8.6 – 24.11.2026
 
 Feinschliff ohne neue Funktionen – 545 Offline-Tests:
